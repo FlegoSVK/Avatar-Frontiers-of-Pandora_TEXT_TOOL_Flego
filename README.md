@@ -44,9 +44,3 @@ Samostatný lokalizačný nástroj pre hru **Avatar: Frontiers of Pandora** (Ubi
 
 ## Fonty a slovenská/česká diakritika
 Všetkých 5 latinkových UI `.otf` fontov hry (`0arame_regular.otf`, `toruk-regular.otf`, `van condensed pro-regular/bold/italic.otf`) už od výroby obsahuje kompletných **40/40** SK+CS znakov aj **8/8** typografických úvodzoviek a pomlčiek so skutočnými vektorovými obrysmi (`BoundsPen`). Nástroj ich vždy automaticky audituje; ak by budúci patch pridal neúplný latinkový `.ttf` font, vstavaný kompozitný syntetizátor chýbajúce glyfy doplní.
-
-## Poznámka k starému prekladu
-Pre prenos staršieho prekladu uloženého v `.locpackbin` súboroch (napr. záloha) môžete použiť:
-```powershell
-".\Avatar Frontiers of Pandora_TEXT_TOOL_Flego.exe" --export --seed-from "D:\ZALOHA PREKLADY\OLD 3\Avatar Frontiers of Pandora"
-```
