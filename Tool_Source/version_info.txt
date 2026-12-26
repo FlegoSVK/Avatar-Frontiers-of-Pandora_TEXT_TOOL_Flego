@@ -1,0 +1,28 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '041b04b0',
+        [StringStruct('CompanyName', 'Flego'),
+         StringStruct('FileDescription', 'Avatar: Frontiers of Pandora - lokalizacny nastroj (SK/CS) - Flego TEXT TOOL'),
+         StringStruct('FileVersion', '1.0.0.0'),
+         StringStruct('InternalName', 'AFOP_TEXT_TOOL_Flego'),
+         StringStruct('LegalCopyright', 'Flego - komunitny preklad'),
+         StringStruct('OriginalFilename', 'Avatar Frontiers of Pandora_TEXT_TOOL_Flego.exe'),
+         StringStruct('ProductName', 'Avatar Frontiers of Pandora TEXT TOOL (Flego)'),
+         StringStruct('ProductVersion', '1.0.0.0')])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1051, 1200])])
+  ]
+)

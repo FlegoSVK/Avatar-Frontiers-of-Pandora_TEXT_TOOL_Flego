@@ -1,0 +1,29 @@
+Avatar: Frontiers of Pandora — TEXT TOOL (Flego) | Report extrakcie
+==========================================================================
+Dátum               : 2026-12-25T12:22:49
+Priečinok hry       : G:\AFOP
+Jazyk               : english
+Deduplikácia        : ÁNO
+
+Nájdené .sdftoc archívy (1):
+  - G:\AFOP\rogue\sdf\pc\data\sdf.sdftoc
+
+Extrahované .locpackbin súbory (4):
+  - blue/localization/packages/english/menus.locpackbin (type=6, recs=30,925)
+  - blue/localization/packages/english/playstation_lines.locpackbin (type=6, recs=1)
+  - blue/localization/packages/english/subtitles.locpackbin (type=7, recs=65,565)
+  - blue/localization/packages/english/subtitles_nocc.locpackbin (type=7, recs=65,565)
+Preskočené netextové .locpackbin súbory (1):
+  - blue/localization/packages/english/durations.locpackbin (type=1)
+
+Celkom záznamov            : 162,056
+Neprázdnych textov         : 157,920
+Zlúčených duplikátov       : 84,508
+Zapísaných riadkov (.TXT)  : 73,412
+
+Audit latinkových UI fontov (40 SK+CS znakov + 8 úvodzoviek/pomlčiek):
+  - [already_complete] blue/baked/ui/fonts/0arame_regular.otf (SK/CS: 40/40, úvodzovky: 8/8)
+  - [already_complete] blue/baked/ui/fonts/toruk-regular.otf (SK/CS: 40/40, úvodzovky: 8/8)
+  - [already_complete] blue/baked/ui/fonts/van condensed pro-bold.otf (SK/CS: 40/40, úvodzovky: 8/8)
+  - [already_complete] blue/baked/ui/fonts/van condensed pro-italic.otf (SK/CS: 40/40, úvodzovky: 8/8)
+  - [already_complete] blue/baked/ui/fonts/van condensed pro-regular.otf (SK/CS: 40/40, úvodzovky: 8/8)
